@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080D1B">
+<meta name="robots" content="noindex">
+<title>The Year We Found Each Other</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-screen="open">
+<nav><button id="back">Back</button><div id="progress" aria-label="Chapters"></div><button id="restart">Restart</button></nav>
+<div id="sky" role="img" aria-label="Saturn and its rings. Drag to turn it."></div>
+<main>
+<section id="open">
+  <h1>The Year We Found Each Other</h1>
+  <p>A little story of how an ordinary message became something worth remembering.</p>
+  <p class="gold">30 May 2026 — the beginning</p>
+  <button class="cta" data-go="intro">Begin the story</button>
+</section>
+<section id="intro" hidden>
+  <p class="big">Every story begins somewhere.<br>Ours began with one little message.</p>
+  <button class="cta" data-go="story">Continue</button>
+</section>
+<section id="story" hidden>
+  <h2>Our memories</h2>
+  <p id="count" aria-live="polite"></p>
+  <svg id="map" viewBox="0 0 320 110"></svg>
+  <ol id="cards"></ol>
+  <button class="cta" data-go="ending">Continue to the chapter’s end</button>
+</section>
+<section id="ending" hidden>
+  <p class="big">Anyway, congratulations. You’ve officially become a recurring character in my otherwise questionable collection of daily thoughts. No refunds, unfortunately.</p>
+  <button class="cta" id="serious">But jokes aside…</button>
+  <div id="heart" hidden>
+    <p>But jokes aside, I’m genuinely glad that a simple message on an ordinary day led to knowing you.</p>
+    <p>I don’t know what every page ahead will hold, but I hope the coming year gives you countless reasons to smile, discover, grow and be proud of the person you’re becoming.</p>
+    <button class="cta" data-go="letter">Open your letter</button>
+  </div>
+</section>
+<section id="letter" hidden>
+  <h2>A letter for the year ahead</h2>
+  <button id="env" aria-label="Open the envelope"><i class="paper"></i><i class="front"></i><i class="flap"></i><i class="seal">✦</i></button>
+  <p id="hint">Tap the envelope</p>
+  <article id="book" hidden tabindex="-1">
+    <p>Dear Anamcara,</p>
+    <p>If someone had told me on 30 May that a simple conversation would become a collection of memories worth preserving, I probably wouldn’t have understood just how much could happen between two ordinary dates.</p>
+    <p>And now, here we are, turning another page.</p>
+    <p>I hope this year is kind to you. I hope you discover things that make you curious, find courage in places you didn’t expect, and recognise the good things in yourself even on the days when they are difficult to notice.</p>
+    <p>May you never feel that you have to become someone else to deserve happiness, respect or appreciation.</p>
+    <p>There are still so many pages ahead, and I hope they hold wonderful things for you.</p>
+    <p>Happy New Year, Anamcara.</p>
+    <button id="close">Close the letter</button>
+  </article>
+  <button class="cta" data-go="story">Return to the timeline</button>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/saturn.js" defer></script>
+<script src="js/timeline.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
